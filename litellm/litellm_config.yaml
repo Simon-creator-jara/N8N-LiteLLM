@@ -1,0 +1,13 @@
+model_list:
+  - model_name: gpt-4o
+    litellm_params:
+      model: openai/gpt-4o
+      api_key: "<YOUR_OPENAI_API_KEY>"
+
+router_settings:
+  # optional but recommended if others will hit your proxy
+  master_key: "sk-admin-123"
+
+general_settings:
+  store_prompts_in_spend_logs: true
+  store_model_in_db: true
